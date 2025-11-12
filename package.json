@@ -1,0 +1,14 @@
+{
+  "name": "yumrush-monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"pnpm --filter @yumrush/api dev\" \"pnpm --filter @yumrush/web dev\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "pnpm": "^8.0.0"
+  }
+}
